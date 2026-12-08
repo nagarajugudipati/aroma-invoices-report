@@ -1,0 +1,9 @@
+AROMA OUTSTANDING INVOICES
+Customer Basil Spa                      C00002
+  INV00001  $000000125.50
+  INV00003  $000000200.00
+  Subtotal  $000000000000325.50
+Customer Cedar Wellness                 C00001
+  INV00002  $000000050.00
+  Subtotal  $000000000000050.00
+Grand total $000000000000375.50
